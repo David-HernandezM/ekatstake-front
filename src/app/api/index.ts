@@ -1,0 +1,1 @@
+export { getVaraPrice } from "./CoinGecko"; 
